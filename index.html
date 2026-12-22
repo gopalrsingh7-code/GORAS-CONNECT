@@ -1,83 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10182b"><meta name="description" content="GORAS CONNECT — an original universe for people, ideas, knowledge, creation and community.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="GORAS CONNECT — The Human Connection & Intelligence Universe. Discover ideas, knowledge, creation and communities.">
 <title>GORAS CONNECT — The Human Connection & Intelligence Universe</title>
+<link rel="stylesheet" href="assets/css/goras-design-system.css">
 <style>
-:root{--bg:#10182b;--panel:rgba(255,255,255,.075);--panel2:rgba(255,255,255,.11);--text:#f6f4ff;--muted:#b9bfd2;--line:rgba(255,255,255,.13);--accent:#a99bff;--mint:#70e1d0;--glow:rgba(126,105,255,.2)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 8% 0%,var(--glow),transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.topbar{position:sticky;top:0;z-index:20;background:rgba(10,15,29,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.topinner{height:66px;max-width:1380px;padding:0 22px;margin:auto;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1.4px;white-space:nowrap}.mark{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--mint));color:#11182b;font-weight:950}.search{flex:1;max-width:520px;margin:auto}.search input{width:100%;border:1px solid var(--line);border-radius:30px;background:var(--panel);padding:11px 17px;color:var(--text);outline:none}.top-actions{display:flex;align-items:center;gap:9px}.top-btn,.theme-btn,.nav-item,.pill{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:13px;padding:10px 13px;cursor:pointer}.top-btn:hover,.nav-item:hover,.pill:hover{border-color:var(--accent)}.layout{max-width:1380px;margin:0 auto;padding:24px 22px 90px;display:grid;grid-template-columns:220px minmax(0,680px) 260px;gap:22px;align-items:start}.sidebar,.rightbar{position:sticky;top:88px}.side-card,.panel,.post,.composer{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:16px;backdrop-filter:blur(15px)}.side-title,.muted,.small{color:var(--muted)}.side-title{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin:5px 8px 12px}.nav-list{display:grid;gap:6px}.nav-item{display:flex;align-items:center;gap:12px;text-align:left;border-color:transparent;background:transparent;padding:12px}.nav-item.active{background:var(--panel2);border-color:var(--line);color:var(--mint)}.nav-icon{width:22px;text-align:center;font-size:18px}.side-note{font-size:12px;line-height:1.6;color:var(--muted);margin:14px 8px 4px}.feed-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 16px}.feed-head h1{font-size:25px;margin:0;letter-spacing:-.7px}.feed-head p{margin:5px 0 0;font-size:12px;color:var(--muted)}.composer{margin-bottom:14px}.composer-top{display:flex;gap:11px;align-items:center}.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--mint));color:#10182b;font-weight:900;flex:none}.composer textarea{width:100%;min-height:48px;max-height:140px;resize:vertical;background:transparent;border:0;color:var(--text);outline:none;padding:12px 0}.composer-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:8px}.tool-picks{display:flex;gap:7px;flex-wrap:wrap}.pill{font-size:12px;padding:8px 10px}.primary{background:linear-gradient(110deg,var(--accent),var(--mint));color:#10182b;border:0;font-weight:800;padding:10px 16px;border-radius:12px;cursor:pointer}.feed-tabs{display:flex;gap:8px;overflow:auto;margin:15px 0}.feed-tabs button{white-space:nowrap}.feed-tabs .selected{background:var(--panel2);border-color:var(--accent);color:var(--mint)}.post{margin:12px 0;padding:17px}.post-head{display:flex;align-items:center;gap:10px}.post-head .avatar{width:38px;height:38px}.post-meta{min-width:0;flex:1}.post-meta strong{display:block;font-size:13px}.post-meta small{font-size:11px;color:var(--muted)}.post-type{font-size:10px;color:var(--mint);letter-spacing:1px;text-transform:uppercase;border:1px solid var(--line);padding:5px 8px;border-radius:20px}.post h3{font-size:18px;margin:15px 0 7px}.post p{font-size:13px;color:var(--muted);line-height:1.7;margin:7px 0}.post-art{min-height:120px;border-radius:14px;margin-top:13px;padding:20px;background:linear-gradient(135deg,rgba(169,155,255,.22),rgba(112,225,208,.14));display:flex;align-items:center;justify-content:center;text-align:center;font-size:24px;font-weight:800;letter-spacing:-.5px}.post-actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:14px;padding-top:12px}.action{background:transparent;border:0;color:var(--muted);font-size:12px;padding:7px 9px;cursor:pointer}.action.active{color:var(--mint)}.rightbar .panel{margin-bottom:13px}.panel h3{font-size:14px;margin:2px 0 12px}.trend{padding:10px 0;border-top:1px solid var(--line)}.trend:first-of-type{border-top:0}.trend b{display:block;font-size:12px}.trend small{font-size:11px;color:var(--muted)}.universe-link{display:flex;align-items:center;gap:9px;padding:9px 0;border-top:1px solid var(--line);font-size:12px}.universe-link:first-of-type{border-top:0}.uicon{width:29px;height:29px;border-radius:9px;background:var(--panel2);display:grid;place-items:center}.notice{font-size:11px;color:var(--muted);line-height:1.55}.theme-row{display:flex;gap:6px;flex-wrap:wrap}.theme-btn{font-size:10px;padding:7px 9px;border-radius:20px;color:var(--muted)}.theme-btn.active{border-color:var(--accent);color:var(--text)}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--line);border-radius:15px}.bottomnav{display:none}
-body[data-theme="sunrise"]{--bg:#fff5e9;--panel:rgba(255,255,255,.62);--panel2:rgba(255,255,255,.86);--text:#34243c;--muted:#766779;--accent:#a05bc4;--mint:#b36b37;--line:rgba(80,48,75,.16);--glow:rgba(240,158,108,.25)}
-body[data-theme="daylight"]{--bg:#edf7f5;--panel:rgba(255,255,255,.62);--panel2:rgba(255,255,255,.86);--text:#183b3a;--muted:#56716e;--accent:#4c7fbd;--mint:#168b79;--line:rgba(35,85,75,.16);--glow:rgba(75,180,160,.2)}
-body[data-theme="sunset"]{--bg:#28182b;--panel:rgba(255,255,255,.075);--panel2:rgba(255,255,255,.13);--text:#fff2ed;--muted:#d2b9c1;--accent:#ffc08a;--mint:#ff9b9b;--line:rgba(255,255,255,.14);--glow:rgba(255,112,90,.2)}
-body[data-theme="chandni"]{--bg:#18233c;--panel:rgba(255,255,255,.075);--panel2:rgba(255,255,255,.13);--text:#f2f5ff;--muted:#b9c6df;--accent:#b8d5ff;--mint:#c5c7ff;--line:rgba(255,255,255,.14);--glow:rgba(137,174,255,.22)}
-body[data-theme="moonlight"]{--bg:#e9edf8;--panel:rgba(255,255,255,.62);--panel2:rgba(255,255,255,.86);--text:#242c4a;--muted:#66708b;--accent:#6e6ad0;--mint:#438f9a;--line:rgba(50,60,110,.15);--glow:rgba(126,130,220,.2)}
-@media(max-width:1050px){.layout{grid-template-columns:190px minmax(0,1fr)}.rightbar{display:none}}
-@media(max-width:700px){.topinner{height:60px;padding:0 13px;gap:10px}.brand{font-size:12px;letter-spacing:1px}.mark{width:34px;height:34px}.search{max-width:none}.top-actions .top-btn{display:none}.layout{display:block;padding:17px 12px 90px}.sidebar{display:none}.feed-head h1{font-size:22px}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;justify-content:space-around;padding:8px 5px calc(8px + env(safe-area-inset-bottom));background:rgba(10,15,29,.94);backdrop-filter:blur(18px);border-top:1px solid var(--line)}.bottomnav a{display:grid;justify-items:center;gap:3px;color:var(--muted);font-size:10px;min-width:48px}.bottomnav a span:first-child{font-size:19px}.composer-tools{align-items:flex-start}.tool-picks{max-width:75%}.post{padding:14px}.feed-tabs{margin-right:-12px;padding-right:12px}}
+/* Homepage composition. Namespaced rules keep the existing design foundation reusable. */
+:root{--home-max:1440px}
+body.gc-universe{margin:0;padding-bottom:92px}
+.gc-page{width:min(100% - 36px,var(--home-max));margin:auto}
+.gc-topbar__inner{width:min(100% - 36px,var(--home-max));margin:auto}
+.gc-brand{letter-spacing:.08em}
+.gc-brand__label{font-size:.9rem}
+.gc-header-actions{display:flex;align-items:center;gap:9px;margin-left:auto}
+.gc-hero{position:relative;overflow:hidden;padding:clamp(26px,5vw,58px);border-radius:30px}
+.gc-hero::after{content:"";position:absolute;right:-70px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(112,225,208,.18),transparent 68%);pointer-events:none}
+.gc-hero__content{position:relative;z-index:1;max-width:780px}
+.gc-hero__title{margin:13px 0 12px;font-size:clamp(2.2rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.06em}
+.gc-hero__title span{background:linear-gradient(100deg,var(--gc-accent),var(--gc-accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gc-hero__actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.gc-hero__meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}
+.gc-section{scroll-margin-top:86px}
+.gc-universe-card{min-height:180px}
+.gc-universe-card .gc-card__description{max-width:34ch}
+.gc-card__status{font-size:.68rem;color:var(--gc-muted);border:1px solid var(--gc-border);padding:5px 8px;border-radius:999px}
+.gc-card--planned{opacity:.78;cursor:default}
+.gc-card--planned:hover{transform:none;box-shadow:0 16px 45px rgba(0,0,0,.16)}
+.gc-quick-grid{margin-top:14px}
+.gc-content-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:18px;align-items:start}
+.gc-feed-column{min-width:0}
+.gc-feed-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 12px}
+.gc-feed-toolbar h2{font-size:1.35rem;margin:0}
+.gc-composer{padding:18px;margin-bottom:14px}
+.gc-composer__row{display:flex;align-items:flex-start;gap:12px}
+.gc-composer textarea{flex:1;min-height:76px;resize:vertical;padding:12px 0;color:var(--gc-text);background:transparent;border:0;outline:0;font:inherit}
+.gc-composer__tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--gc-border);padding-top:13px;margin-top:8px}
+.gc-picks{display:flex;gap:7px;flex-wrap:wrap}
+.gc-pick{padding:7px 10px;border-radius:999px;border:1px solid var(--gc-border);background:rgba(255,255,255,.04);color:var(--gc-muted);cursor:pointer;font-size:.76rem}
+.gc-pick.active{border-color:var(--gc-accent);color:var(--gc-text);background:var(--gc-surface)}
+.gc-feed-tabs{display:flex;gap:7px;overflow:auto;padding:3px 0 10px}
+.gc-feed-tabs .gc-button{white-space:nowrap;min-height:36px;padding:0 12px;font-size:.78rem}
+.gc-feed-tabs .selected{border-color:var(--gc-accent);color:var(--gc-accent-2)}
+.gc-post{padding:18px;margin:12px 0}
+.gc-post__head{display:flex;align-items:center;gap:10px}
+.gc-post__avatar{width:38px;height:38px;display:grid;place-items:center;flex:none;border-radius:50%;background:linear-gradient(135deg,var(--gc-accent),var(--gc-accent-2));color:#10182b;font-weight:900}
+.gc-post__meta{min-width:0;flex:1}
+.gc-post__meta strong{display:block;font-size:.84rem}
+.gc-post__meta small{color:var(--gc-muted);font-size:.72rem}
+.gc-post__type{font-size:.65rem;color:var(--gc-accent-2);border:1px solid var(--gc-border);border-radius:999px;padding:5px 8px}
+.gc-post h3{font-size:1.08rem;margin:15px 0 6px}
+.gc-post p{color:var(--gc-muted);font-size:.87rem;line-height:1.7;margin:7px 0}
+.gc-post__art{min-height:110px;margin-top:13px;padding:20px;display:grid;place-items:center;text-align:center;border-radius:15px;background:linear-gradient(130deg,rgba(169,155,255,.18),rgba(112,225,208,.13));font-weight:850;font-size:clamp(1.1rem,3vw,1.7rem)}
+.gc-post__actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--gc-border);margin-top:13px;padding-top:10px}
+.gc-post__action{border:0;background:transparent;color:var(--gc-muted);padding:7px 9px;cursor:pointer;font-size:.78rem}
+.gc-post__action.active{color:var(--gc-accent-2)}
+.gc-side-panel{padding:18px;margin-bottom:13px}
+.gc-side-panel h3{font-size:.92rem;margin:0 0 12px}
+.gc-side-link{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--gc-border);font-size:.82rem}
+.gc-side-link:first-of-type{border-top:0}
+.gc-side-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--gc-surface-strong);color:var(--gc-accent-2)}
+.gc-side-link small{display:block;color:var(--gc-muted);font-size:.72rem;margin-top:2px}
+.gc-theme-row{display:flex;gap:7px;flex-wrap:wrap}
+.gc-theme-btn{padding:7px 10px;border:1px solid var(--gc-border);border-radius:999px;background:var(--gc-surface);color:var(--gc-muted);font-size:.72rem;cursor:pointer}
+.gc-theme-btn.active{border-color:var(--gc-accent);color:var(--gc-text)}
+.gc-notice{font-size:.74rem;line-height:1.6;color:var(--gc-muted)}
+.gc-empty{padding:26px;text-align:center;color:var(--gc-muted);border:1px dashed var(--gc-border);border-radius:16px;font-size:.86rem}
+.gc-bottom-nav{display:none}
+body[data-theme="sunrise"]{--gc-bg:#fff5e9;--gc-surface:rgba(255,255,255,.62);--gc-surface-strong:rgba(255,255,255,.86);--gc-border:rgba(80,48,75,.16);--gc-text:#34243c;--gc-muted:#766779;--gc-accent:#a05bc4;--gc-accent-2:#b36b37;--gc-glow:rgba(240,158,108,.25);color-scheme:light}
+body[data-theme="daylight"]{--gc-bg:#edf7f5;--gc-surface:rgba(255,255,255,.62);--gc-surface-strong:rgba(255,255,255,.86);--gc-border:rgba(35,85,75,.16);--gc-text:#183b3a;--gc-muted:#56716e;--gc-accent:#4c7fbd;--gc-accent-2:#168b79;--gc-glow:rgba(75,180,160,.2);color-scheme:light}
+body[data-theme="sunset"]{--gc-bg:#28182b;--gc-accent:#ffc08a;--gc-accent-2:#ff9b9b;--gc-glow:rgba(255,112,90,.2)}
+body[data-theme="chandni"]{--gc-bg:#18233c;--gc-surface:rgba(255,255,255,.075);--gc-surface-strong:rgba(255,255,255,.13);--gc-text:#f2f5ff;--gc-muted:#b9c6df;--gc-accent:#b8d5ff;--gc-accent-2:#c5c7ff;--gc-glow:rgba(137,174,255,.22)}
+body[data-theme="moonlight"]{--gc-bg:#e9edf8;--gc-surface:rgba(255,255,255,.62);--gc-surface-strong:rgba(255,255,255,.86);--gc-border:rgba(50,60,110,.15);--gc-text:#242c4a;--gc-muted:#66708b;--gc-accent:#6e6ad0;--gc-accent-2:#438f9a;--gc-glow:rgba(126,130,220,.2);color-scheme:light}
+@media(max-width:980px){.gc-content-grid{grid-template-columns:minmax(0,1fr) 250px}.gc-universe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.gc-page,.gc-topbar__inner{width:min(100% - 24px,var(--home-max))}.gc-header-actions .gc-button--quiet{display:none}.gc-content-grid{grid-template-columns:1fr}.gc-content-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gc-side-panel{margin:0}.gc-hero{padding:25px 20px}.gc-universe-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.gc-universe-card{min-height:170px;padding:16px}.gc-card__description{font-size:.8rem}}
+@media(max-width:520px){body.gc-universe{padding-bottom:calc(78px + env(safe-area-inset-bottom))}.gc-brand__label{font-size:.72rem}.gc-search input{min-height:38px;font-size:.8rem}.gc-content-aside{grid-template-columns:1fr}.gc-universe-grid{grid-template-columns:1fr}.gc-universe-card{min-height:145px}.gc-hero__title{font-size:2.35rem}.gc-feed-toolbar{align-items:flex-start;flex-direction:column}.gc-bottom-nav{position:fixed;inset:auto 0 0;z-index:70;display:flex;justify-content:space-around;gap:3px;padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--gc-border);background:rgba(9,14,28,.88);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}.gc-bottom-nav a{display:grid;justify-items:center;gap:3px;min-width:44px;color:var(--gc-muted);font-size:.62rem}.gc-bottom-nav a span:first-child{font-size:1.1rem}}
 </style>
 </head>
-<body data-theme="deep">
-<header class="topbar"><div class="topinner">
-<a class="brand" href="#"><span class="mark">G</span><span>GORAS CONNECT</span></a>
-<div class="search"><input id="globalSearch" type="search" placeholder="Search ideas, people, knowledge…" aria-label="Search GORAS"></div>
-<div class="top-actions"><button class="top-btn" type="button" id="themeTop">Appearance</button><a class="top-btn" href="rachna/">Create ↗</a></div>
-</div></header>
-<main class="layout">
-<aside class="sidebar">
-<div class="side-card"><div class="side-title">Your GORAS</div><nav class="nav-list" aria-label="Main navigation">
-<a class="nav-item active" href="#home"><span class="nav-icon">⌂</span>Home Feed</a>
-<a class="nav-item" href="#discover"><span class="nav-icon">✧</span>Discover</a>
-<a class="nav-item" href="samaj.html"><span class="nav-icon">◉</span>Communities</a>
-<a class="nav-item" href="rachna/"><span class="nav-icon">✎</span>Creation Studio</a>\n<a class="nav-item" href="swaroop/"><span class="nav-icon">◉</span>SWAROOP Identity</a>
-<a class="nav-item" href="samaj.html"><span class="nav-icon">◉</span>SAMAJ Communities</a>
-<a class="nav-item" href="baatchit.html"><span class="nav-icon">✉</span>BAATCHIT Messages</a>
-<a class="nav-item" href="prerna.html"><span class="nav-icon">✧</span>GORAS PRERNA</a><a class="nav-item" href="buddhi.html"><span class="nav-icon">◎</span>GORAS BUDDHI</a><a class="nav-item" href="nirman.html"><span class="nav-icon">⚙</span>GORAS NIRMAN</a><a class="nav-item" href="reality.html"><span class="nav-icon">◇</span>GORAS REALITY</a>\n<a class="nav-item" href="bazaar.html"><span class="nav-icon">◇</span>GORAS BAZAAR</a>
-<a class="nav-item" href="#universes"><span class="nav-icon">◎</span>Universes</a>
-<a class="nav-item" href="#saved"><span class="nav-icon">◇</span>Saved</a>
-</nav><p class="side-note">One connected space for people, ideas, knowledge and creation.</p></div>
-<div class="side-card" style="margin-top:13px"><div class="side-title">Appearance</div><div class="theme-row">
-<button class="theme-btn" data-theme="sunrise">Sunrise</button><button class="theme-btn" data-theme="daylight">Daylight</button><button class="theme-btn" data-theme="sunset">Sunset</button><button class="theme-btn" data-theme="chandni">Chandni Raat</button><button class="theme-btn" data-theme="moonlight">Moonlight</button><button class="theme-btn active" data-theme="deep">Deep Dark</button>
-</div></div>
-</aside>
-<section class="feed" id="home">
-<div class="feed-head"><div><h1>Your connected universe.</h1><p>Discover. Express. Create. Grow together.</p></div><span class="post-type">Preview</span></div>
-<section class="composer" aria-label="Create a post"><div class="composer-top"><div class="avatar">G</div><textarea id="postText" maxlength="600" placeholder="What would you like to share with the GORAS universe?"></textarea></div><div class="composer-tools"><div class="tool-picks"><button class="pill" data-kind="Thought">✧ Thought</button><button class="pill" data-kind="Knowledge">▤ Knowledge</button><button class="pill" data-kind="Creation">✎ Creation</button><button class="pill" data-kind="Question">? Question</button></div><button class="primary" id="publishPost" type="button">Share</button></div><p class="notice" id="composerNote">Demo mode: posts are stored only in this browser on this device. No account or cloud publishing is connected.</p></section>
-<div class="feed-tabs" role="group" aria-label="Feed filters"><button class="pill selected" data-filter="All">For You</button><button class="pill" data-filter="Knowledge">Knowledge</button><button class="pill" data-filter="Creation">Creations</button><button class="pill" data-filter="Thought">Thoughts</button><button class="pill" data-filter="Question">Questions</button></div>
-<div id="feedList" aria-live="polite"></div>
-</section>
-<aside class="rightbar" id="discover">
-<div class="panel"><h3>Explore GORAS</h3>
-<a class="universe-link" href="rachna/"><span class="uicon">✎</span><span><b>RACHNA</b><br><span class="muted">Create ideas & projects</span></span></a>\n<a class="universe-link" href="swaroop/"><span class="uicon">◉</span><span><b>SWAROOP</b><br><span class="muted">Your living digital identity</span></span></a>
-<a class="universe-link" href="samaj.html"><span class="uicon">◉</span><span><b>SAMAJ</b><br><span class="muted">Communities & shared interests</span></span></a>
-<a class="universe-link" href="buddhi.html"><span class="uicon">◎</span><span><b>BUDDHI</b><br><span class="muted">Intelligence & learning</span></span></a>
-<a class="universe-link" href="#universes"><span class="uicon">◉</span><span><b>SAMAJ</b><br><span class="muted">Community & connection</span></span></a>
-<a class="universe-link" href="manch.html"><span class="uicon">▶</span><span><b>MANCH</b><br><span class="muted">Video, audio & creative expression</span></span></a>
-<a class="universe-link" href="baatchit.html"><span class="uicon">⌁</span><span><b>BAATCHIT</b><br><span class="muted">Conversations & messages</span></span></a>\n<a class="universe-link" href="bazaar.html"><span class="uicon">◇</span><span><b>GORAS BAZAAR</b><br><span class="muted">Discover & showcase digital creations</span></span></a>
-<a class="universe-link" href="prerna.html"><span class="uicon">✧</span><span><b>GORAS PRERNA</b><br><span class="muted">Discover ideas, knowledge & inspiration</span></span></a>
-</div>
-<div class="panel" id="communities"><h3>Discover themes</h3><div class="trend"><b>#IdeasThatMatter</b><small>Ideas & innovation</small></div><div class="trend"><b>#LearnTogether</b><small>Knowledge & learning</small></div><div class="trend"><b>#CreateOriginal</b><small>Creative expression</small></div><div class="trend"><b>#BuildForBharat</b><small>Community projects</small></div></div>
-<div class="panel" id="universes"><h3>About this experience</h3><p class="notice">This is the first interactive front-end preview. Accounts, real people, messaging, video hosting, AI services, moderation and cloud feeds require future backend development.</p><a class="universe-link" href="https://github.com/gopalrsingh7-code/GORAS-CONNECT" target="_blank" rel="noopener">View project on GitHub ↗</a></div>
-</aside>
+<body class="gc-universe" data-theme="deep-dark" data-gc-theme="deep-dark">
+<header class="gc-topbar">
+  <div class="gc-topbar__inner">
+    <a class="gc-brand" href="#home" aria-label="GORAS CONNECT home"><span class="gc-brand__mark">G</span><span class="gc-brand__label">GORAS CONNECT</span></a>
+    <div class="gc-search"><input id="globalSearch" type="search" placeholder="Search ideas, people, knowledge…" aria-label="Search GORAS"></div>
+    <div class="gc-header-actions">
+      <button class="gc-button gc-button--quiet" id="themeTop" type="button">◐ Appearance</button>
+      <a class="gc-button gc-button--primary" href="rachna/">＋ Create</a>
+    </div>
+  </div>
+</header>
+
+<main class="gc-page" id="home">
+  <section class="gc-section">
+    <div class="gc-hero gc-glass">
+      <div class="gc-hero__content">
+        <p class="gc-eyebrow">THE HUMAN CONNECTION & INTELLIGENCE UNIVERSE</p>
+        <h1 class="gc-hero__title">One Universe.<br><span>Infinite Possibilities.</span></h1>
+        <p class="gc-subheading">Beyond connecting people — connect ideas, knowledge, capabilities, experiences and collective intelligence.</p>
+        <div class="gc-hero__actions">
+          <a class="gc-button gc-button--primary" href="#universes">Explore Universes <span aria-hidden="true">↗</span></a>
+          <a class="gc-button" href="rachna/">Start Creating</a>
+        </div>
+        <div class="gc-hero__meta"><span class="gc-pill">✦ Discover</span><span class="gc-pill">⌁ Connect</span><span class="gc-pill">✎ Create</span><span class="gc-pill">◎ Grow</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gc-section" id="universes">
+    <div class="gc-section__head"><div><p class="gc-eyebrow">YOUR DIGITAL WORLD</p><h2 class="gc-heading" style="font-size:clamp(1.65rem,3vw,2.45rem)">Explore GORAS Universes</h2><p class="gc-subheading">A connected gateway to the places where you communicate, learn, create and build.</p></div><span class="gc-pill">18 Universe vision</span></div>
+    <div class="gc-universe-grid">
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--violet" href="buddhi.html"><div class="gc-card__top"><span class="gc-card__icon">◎</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">BUDDHI</h3><p class="gc-card__description">Intelligence, learning, insight and thoughtful exploration.</p></div><div class="gc-card__bottom"><span class="gc-muted">Explore intelligence</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--mint" href="rachna/"><div class="gc-card__top"><span class="gc-card__icon">✎</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">RACHNA</h3><p class="gc-card__description">Universal creation, design and collaboration space.</p></div><div class="gc-card__bottom"><span class="gc-muted">Imagine. Design. Create.</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--gold" href="samaj.html"><div class="gc-card__top"><span class="gc-card__icon">◉</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">SAMAJ</h3><p class="gc-card__description">Communities, shared interests and collective growth.</p></div><div class="gc-card__bottom"><span class="gc-muted">Find your community</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--rose" href="baatchit.html"><div class="gc-card__top"><span class="gc-card__icon">⌁</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">BAATCHIT</h3><p class="gc-card__description">Communication, conversations and meaningful connection.</p></div><div class="gc-card__bottom"><span class="gc-muted">Start a conversation</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive" href="swaroop/"><div class="gc-card__top"><span class="gc-card__icon">◈</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">SWAROOP</h3><p class="gc-card__description">Your living digital identity and personal presence.</p></div><div class="gc-card__bottom"><span class="gc-muted">Discover your identity</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--gold" href="manch.html"><div class="gc-card__top"><span class="gc-card__icon">▶</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">MANCH</h3><p class="gc-card__description">A personal digital space for expression and experiences.</p></div><div class="gc-card__bottom"><span class="gc-muted">Visit your Manch</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--mint" href="bazaar.html"><div class="gc-card__top"><span class="gc-card__icon">◇</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">BAZAAR</h3><p class="gc-card__description">Discover and showcase digital creations and offerings.</p></div><div class="gc-card__bottom"><span class="gc-muted">Explore the Bazaar</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--violet" href="nirman.html"><div class="gc-card__top"><span class="gc-card__icon">⚙</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">NIRMAN</h3><p class="gc-card__description">Build systems, solutions and new technology foundations.</p></div><div class="gc-card__bottom"><span class="gc-muted">Build something new</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive gc-card--rose" href="prerna.html"><div class="gc-card__top"><span class="gc-card__icon">✧</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">PRERNA</h3><p class="gc-card__description">Ideas, inspiration, discovery and positive action.</p></div><div class="gc-card__bottom"><span class="gc-muted">Find inspiration</span><span class="gc-card__arrow">↗</span></div></a>
+      <a class="gc-card gc-universe-card gc-card--interactive" href="reality.html"><div class="gc-card__top"><span class="gc-card__icon">◇</span><span class="gc-card__status">Open</span></div><div><h3 class="gc-card__title">REALITY</h3><p class="gc-card__description">Explore digital experiences and emerging realities.</p></div><div class="gc-card__bottom"><span class="gc-muted">Explore experiences</span><span class="gc-card__arrow">↗</span></div></a>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--gold"><div class="gc-card__top"><span class="gc-card__icon">✦</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">KNOWLEDGE</h3><p class="gc-card__description">Knowledge libraries, learning paths and shared wisdom.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--mint"><div class="gc-card__top"><span class="gc-card__icon">⌕</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">RESEARCH</h3><p class="gc-card__description">Research, discovery, evidence and new understanding.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--violet"><div class="gc-card__top"><span class="gc-card__icon">⌘</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">TECHNOLOGY</h3><p class="gc-card__description">Tools, platforms and connected technology systems.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--rose"><div class="gc-card__top"><span class="gc-card__icon">▣</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">DEVELOPMENT</h3><p class="gc-card__description">Personal, community and digital capability development.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--mint"><div class="gc-card__top"><span class="gc-card__icon">◉</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">CREATOR</h3><p class="gc-card__description">Creator tools, identity, collaboration and growth.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--violet"><div class="gc-card__top"><span class="gc-card__icon">▸</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">CINEMA & MUSIC</h3><p class="gc-card__description">Audio-visual storytelling, performance and sound.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+      <div class="gc-card gc-universe-card gc-card--planned gc-card--gold"><div class="gc-card__top"><span class="gc-card__icon">ॐ</span><span class="gc-card__status">Planned</span></div><div><h3 class="gc-card__title">EDUCATION & DIVINE</h3><p class="gc-card__description">Education, culture, values and contemplative discovery.</p></div><div class="gc-card__bottom"><span class="gc-muted">Future universe</span></div></div>
+    </div>
+  </section>
+
+  <section class="gc-section" id="quick-access">
+    <div class="gc-section__head"><div><p class="gc-eyebrow">MOVE THROUGH YOUR WORLD</p><h2 class="gc-heading" style="font-size:clamp(1.5rem,3vw,2.1rem)">Quick Access</h2></div></div>
+    <div class="gc-quick-grid">
+      <a class="gc-quick-link" href="rachna/"><span class="gc-quick-link__icon">✎</span><span><b>Creation Studio</b><br><span class="gc-muted">Make something original</span></span></a>
+      <a class="gc-quick-link" href="baatchit.html"><span class="gc-quick-link__icon">⌁</span><span><b>Messages</b><br><span class="gc-muted">Open BAATCHIT</span></span></a>
+      <a class="gc-quick-link" href="swaroop/"><span class="gc-quick-link__icon">◈</span><span><b>SWAROOP</b><br><span class="gc-muted">Living digital identity</span></span></a>
+      <a class="gc-quick-link" href="bazaar.html"><span class="gc-quick-link__icon">◇</span><span><b>GORAS BAZAAR</b><br><span class="gc-muted">Explore creations</span></span></a>
+    </div>
+  </section>
+
+  <section class="gc-section" id="home-feed">
+    <div class="gc-section__head"><div><p class="gc-eyebrow">COMMUNITY PULSE</p><h2 class="gc-heading" style="font-size:clamp(1.5rem,3vw,2.1rem)">Ideas & Discoveries</h2><p class="gc-subheading">The original local demo feed is preserved below the Universe Gateway.</p></div><span class="gc-pill">Local preview</span></div>
+    <div class="gc-content-grid">
+      <div class="gc-feed-column">
+        <section class="gc-composer gc-glass" aria-label="Create a post">
+          <div class="gc-composer__row"><div class="gc-post__avatar">G</div><textarea id="postText" maxlength="600" placeholder="What would you like to share with the GORAS universe?"></textarea></div>
+          <div class="gc-composer__tools"><div class="gc-picks"><button class="gc-pick active" data-kind="Thought" type="button">✧ Thought</button><button class="gc-pick" data-kind="Knowledge" type="button">▤ Knowledge</button><button class="gc-pick" data-kind="Creation" type="button">✎ Creation</button><button class="gc-pick" data-kind="Question" type="button">? Question</button></div><button class="gc-button gc-button--primary" id="publishPost" type="button">Share</button></div>
+          <p class="gc-notice" id="composerNote">Demo mode: posts are stored only in this browser on this device. No account or cloud publishing is connected.</p>
+        </section>
+        <div class="gc-feed-tabs" role="group" aria-label="Feed filters"><button class="gc-button selected" data-filter="All" type="button">For You</button><button class="gc-button" data-filter="Knowledge" type="button">Knowledge</button><button class="gc-button" data-filter="Creation" type="button">Creations</button><button class="gc-button" data-filter="Thought" type="button">Thoughts</button><button class="gc-button" data-filter="Question" type="button">Questions</button><button class="gc-button" id="savedFilter" type="button">◇ Saved</button></div>
+        <div id="feedList" aria-live="polite"></div>
+      </div>
+      <aside class="gc-content-aside">
+        <div class="gc-side-panel gc-glass"><h3>Discover GORAS</h3>
+          <a class="gc-side-link" href="samaj.html"><span class="gc-side-icon">◉</span><span><b>SAMAJ</b><small>Communities & shared interests</small></span></a>
+          <a class="gc-side-link" href="prerna.html"><span class="gc-side-icon">✧</span><span><b>PRERNA</b><small>Ideas & inspiration</small></span></a>
+          <a class="gc-side-link" href="buddhi.html"><span class="gc-side-icon">◎</span><span><b>BUDDHI</b><small>Intelligence & learning</small></span></a>
+          <a class="gc-side-link" href="nirman.html"><span class="gc-side-icon">⚙</span><span><b>NIRMAN</b><small>Build new systems</small></span></a>
+          <a class="gc-side-link" href="reality.html"><span class="gc-side-icon">◇</span><span><b>REALITY</b><small>Digital experiences</small></span></a>
+        </div>
+        <div class="gc-side-panel gc-glass" id="saved"><h3>Discover themes</h3><p class="gc-notice">#IdeasThatMatter · #LearnTogether · #CreateOriginal · #BuildForBharat</p><hr class="gc-divider"><h3 style="margin-top:14px">Appearance</h3><div class="gc-theme-row" aria-label="Choose theme">
+          <button class="gc-theme-btn" data-theme="sunrise" type="button">Sunrise</button><button class="gc-theme-btn" data-theme="daylight" type="button">Daylight</button><button class="gc-theme-btn" data-theme="sunset" type="button">Sunset</button><button class="gc-theme-btn" data-theme="chandni" type="button">Chandni Raat</button><button class="gc-theme-btn" data-theme="moonlight" type="button">Moonlight</button><button class="gc-theme-btn active" data-theme="deep-dark" type="button">Deep Dark</button>
+        </div></div>
+        <div class="gc-side-panel gc-glass"><h3>About this preview</h3><p class="gc-notice">This is an interactive front-end preview. Accounts, real messaging, video hosting, AI services, moderation and cloud feeds require future backend development.</p><a class="gc-side-link" href="https://github.com/gopalrsingh7-code/GORAS-CONNECT" target="_blank" rel="noopener"><span class="gc-side-icon">⌘</span><span><b>Project on GitHub</b><small>View source repository ↗</small></span></a></div>
+      </aside>
+    </div>
+  </section>
 </main>
-<nav class="bottomnav" aria-label="Mobile navigation"><a href="#home"><span>⌂</span><span>Home</span></a><a href="#discover"><span>✧</span><span>Discover</span></a><a href="rachna/"><span>＋</span><span>Create</span></a><a href="samaj.html"><span>◉</span><span>Connect</span></a><a href="baatchit.html"><span>✉</span><span>Chat</span></a><a href="#universes"><span>◎</span><span>More</span></a></nav>
+
+<nav class="gc-bottom-nav" aria-label="Mobile navigation">
+  <a href="#home"><span>⌂</span><span>Home</span></a><a href="#universes"><span>✧</span><span>Explore</span></a><a href="rachna/"><span>＋</span><span>Create</span></a><a href="samaj.html"><span>◉</span><span>Samaj</span></a><a href="baatchit.html"><span>⌁</span><span>Chat</span></a>
+</nav>
+
 <script>
-const STORE='goras_connect_local_posts_v1';let selectedKind='Thought',activeFilter='All',activeSearch='';
+const STORE='goras_connect_local_posts_v1';
+const THEME_STORE='goras_connect_theme_v1';
+let selectedKind='Thought',activeFilter='All',activeSearch='',showSavedOnly=false;
 const seed=[
 {id:'sample-1',kind:'Thought',author:'GORAS IDEA SPACE',time:'Featured concept',title:'Connection can become creation.',body:'A meaningful digital universe should help people do more than scroll. It should help them discover knowledge, express ideas, build projects and grow with others.',likes:12,liked:false,saved:false,art:'CONNECT  ✦  CREATE  ✦  GROW'},
 {id:'sample-2',kind:'Knowledge',author:'GORAS KNOWLEDGE SPACE',time:'Featured concept',title:'Learning is stronger when shared.',body:'Bring a question, share what you learn, and turn useful knowledge into something that others can explore and build upon.',likes:8,liked:false,saved:false,art:'KNOWLEDGE  →  POSSIBILITY'},
 {id:'sample-3',kind:'Creation',author:'GORAS CREATION SPACE',time:'Featured concept',title:'Every original idea deserves a place to grow.',body:'Start with a small thought. Shape it into a brief, plan the work and use the creation studio to take the next step.',likes:16,liked:false,saved:false,art:'IMAGINE  /  MAKE  /  SHARE'}
 ];
 function readPosts(){try{const p=JSON.parse(localStorage.getItem(STORE)||'[]');return Array.isArray(p)?p:[]}catch(e){return[]}}
-let userPosts=readPosts();function safeSave(){try{localStorage.setItem(STORE,JSON.stringify(userPosts));return true}catch(e){alert('Browser storage is full or unavailable. This post was not saved.');return false}}
+let userPosts=readPosts();
+function safeSave(){try{localStorage.setItem(STORE,JSON.stringify(userPosts));return true}catch(e){alert('Browser storage is full or unavailable. This post was not saved.');return false}}
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
-function render(){const list=document.getElementById('feedList');list.replaceChildren();let items=[...userPosts,...seed].filter(p=>(activeFilter==='All'||p.kind===activeFilter)&&((p.title+' '+p.body+' '+p.author+' '+p.kind).toLowerCase().includes(activeSearch)));if(!items.length){list.append(el('div','empty','No posts match this view yet. Try another filter or share something new.'));return}
-items.forEach(post=>{const card=el('article','post');const head=el('div','post-head');head.append(el('div','avatar','G'));const meta=el('div','post-meta');meta.append(el('strong','',post.author),el('small','',post.time));head.append(meta,el('span','post-type',post.kind));card.append(head,el('h3','',post.title),el('p','',post.body));if(post.art)card.append(el('div','post-art','✦  '+post.art));const actions=el('div','post-actions');const like=el('button','action'+(post.liked?' active':''),'♡ '+(post.likes||0)+' Appreciate');like.type='button';like.addEventListener('click',()=>{post.liked=!post.liked;post.likes=Math.max(0,(post.likes||0)+(post.liked?1:-1));if(!post.id.startsWith('sample-'))safeSave();render()});const save=el('button','action'+(post.saved?' active':''),post.saved?'◆ Saved':'◇ Save');save.type='button';save.addEventListener('click',()=>{post.saved=!post.saved;if(!post.id.startsWith('sample-'))safeSave();else{const key='goras_connect_saved_samples_v1';let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}if(post.saved)saved.push(post.id);else saved=saved.filter(x=>x!==post.id);localStorage.setItem(key,JSON.stringify(saved))}render()});actions.append(like,save);card.append(actions);list.append(card)})}
-document.querySelectorAll('[data-kind]').forEach(b=>b.addEventListener('click',()=>{selectedKind=b.dataset.kind;document.getElementById('composerNote').textContent='Post type selected: '+selectedKind+'. Demo mode — saved only on this device.';document.querySelectorAll('[data-kind]').forEach(x=>x.style.borderColor=x===b?'var(--accent)':'var(--line)')}));
-document.getElementById('publishPost').addEventListener('click',()=>{const field=document.getElementById('postText'),body=field.value.trim();if(body.length<3){alert('Please write a little more before sharing.');field.focus();return}const title=body.length>72?body.slice(0,69)+'…':body;const post={id:'local-'+Date.now(),kind:selectedKind,author:'YOU · THIS DEVICE',time:'Just now · Local preview',title,body,likes:0,liked:false,saved:false};userPosts.unshift(post);if(!safeSave()){userPosts.shift();return}field.value='';activeFilter='All';document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x.dataset.filter==='All'));render()});
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x===b));render()}));
+function savedSamples(){try{return JSON.parse(localStorage.getItem('goras_connect_saved_samples_v1')||'[]')}catch(e){return[]}}
+function isSaved(p){return p.id.startsWith('sample-')?savedSamples().includes(p.id):!!p.saved}
+function render(){const list=document.getElementById('feedList');list.replaceChildren();let items=[...userPosts,...seed].filter(p=>(activeFilter==='All'||p.kind===activeFilter)&&((p.title+' '+p.body+' '+p.author+' '+p.kind).toLowerCase().includes(activeSearch))&&(!showSavedOnly||isSaved(p)));if(!items.length){list.append(el('div','gc-empty','No posts match this view yet. Try another filter or share something new.'));return}
+items.forEach(post=>{const card=el('article','gc-post gc-glass');const head=el('div','gc-post__head');head.append(el('div','gc-post__avatar','G'));const meta=el('div','gc-post__meta');meta.append(el('strong','',post.author),el('small','',post.time));head.append(meta,el('span','gc-post__type',post.kind));card.append(head,el('h3','',post.title),el('p','',post.body));if(post.art)card.append(el('div','gc-post__art','✦  '+post.art));const actions=el('div','gc-post__actions');const like=el('button','gc-post__action'+(post.liked?' active':''),'♡ '+(post.likes||0)+' Appreciate');like.type='button';like.addEventListener('click',()=>{post.liked=!post.liked;post.likes=Math.max(0,(post.likes||0)+(post.liked?1:-1));if(!post.id.startsWith('sample-'))safeSave();render()});const save=el('button','gc-post__action'+(isSaved(post)?' active':''),isSaved(post)?'◆ Saved':'◇ Save');save.type='button';save.addEventListener('click',()=>{if(post.id.startsWith('sample-')){let ids=savedSamples();if(ids.includes(post.id))ids=ids.filter(x=>x!==post.id);else ids.push(post.id);localStorage.setItem('goras_connect_saved_samples_v1',JSON.stringify(ids))}else{post.saved=!post.saved;if(!safeSave())return}render()});actions.append(like,save);card.append(actions);list.append(card)})}
+document.querySelectorAll('[data-kind]').forEach(b=>b.addEventListener('click',()=>{selectedKind=b.dataset.kind;document.getElementById('composerNote').textContent='Post type selected: '+selectedKind+'. Demo mode — saved only on this device.';document.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('active',x===b))}));
+document.getElementById('publishPost').addEventListener('click',()=>{const field=document.getElementById('postText'),body=field.value.trim();if(body.length<3){alert('Please write a little more before sharing.');field.focus();return}const title=body.length>72?body.slice(0,69)+'…':body;const post={id:'local-'+Date.now(),kind:selectedKind,author:'YOU · THIS DEVICE',time:'Just now · Local preview',title,body,likes:0,liked:false,saved:false};userPosts.unshift(post);if(!safeSave()){userPosts.shift();return}field.value='';activeFilter='All';showSavedOnly=false;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x.dataset.filter==='All'));render()});
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;showSavedOnly=false;document.getElementById('savedFilter').classList.remove('selected');document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x===b));render()}));
+document.getElementById('savedFilter').addEventListener('click',e=>{showSavedOnly=!showSavedOnly;activeFilter='All';e.currentTarget.classList.toggle('selected',showSavedOnly);document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x.dataset.filter==='All'&&!showSavedOnly));render()});
 document.getElementById('globalSearch').addEventListener('input',e=>{activeSearch=e.target.value.trim().toLowerCase();render()});
-document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme)));function setTheme(t){document.body.dataset.theme=t;document.querySelectorAll('[data-theme]').forEach(b=>b.classList.toggle('active',b.dataset.theme===t))}
-document.getElementById('themeTop').addEventListener('click',()=>{document.querySelector('.sidebar .side-card:nth-child(2)').scrollIntoView({behavior:'smooth',block:'center'})});
-try{const saved=JSON.parse(localStorage.getItem('goras_connect_saved_samples_v1')||'[]');seed.forEach(p=>p.saved=saved.includes(p.id))}catch(e){}render();
+const themeMap={'sunrise':'sunrise','daylight':'daylight','sunset':'sunset','chandni':'chandni','moonlight':'moonlight','deep-dark':'deep-dark'};
+function setTheme(t,save=true){if(!themeMap[t])return;document.body.dataset.theme=t;document.body.dataset.gcTheme=t;document.querySelectorAll('[data-theme]').forEach(b=>b.classList.toggle('active',b.dataset.theme===t));if(save){try{localStorage.setItem(THEME_STORE,t)}catch(e){}}}
+document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme)));
+document.getElementById('themeTop').addEventListener('click',()=>{document.querySelector('.gc-side-panel:nth-child(2)')?.scrollIntoView({behavior:'smooth',block:'center'})});
+try{setTheme(localStorage.getItem(THEME_STORE)||'deep-dark',false)}catch(e){setTheme('deep-dark',false)}
+render();
 </script>
-</body></html>
+</body>
+</html>
